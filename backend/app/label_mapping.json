@@ -1,8 +1,0 @@
-{
-  "num_labels": 17,
-  "problem_type": "multi_label_classification",
-  "labels": ["AJ", "BJ", "BX", "CJ", "CK", "CQ", "CR", "FS", "FZ", "JG", "PL", "QF", "SG", "SL", "TJ", "TL", "ZW"],
-  "label_to_id": {"AJ": 0, "BJ": 1, "BX": 2, "CJ": 3, "CK": 4, "CQ": 5, "CR": 6, "FS": 7, "FZ": 8, "JG": 9, "PL": 10, "QF": 11, "SG": 12, "SL": 13, "TJ": 14, "TL": 15, "ZW": 16},
-  "id_to_label": {"0": "AJ", "1": "BJ", "2": "BX", "3": "CJ", "4": "CK", "5": "CQ", "6": "CR", "7": "FS", "8": "FZ", "9": "JG", "10": "PL", "11": "QF", "12": "SG", "13": "SL", "14": "TJ", "15": "TL", "16": "ZW"},
-  "files": {"seq_cls_train.jsonl": 18798, "seq_cls_test.jsonl": 8056}
-}
